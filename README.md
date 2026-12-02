@@ -1,5 +1,5 @@
 This folder contains artifacts accompanying the paper **A Formalization of the Double Gluing Construction in UniMath**.
-All contents can also be found on the following Github: https://github.com/DieBundesregierung/DoubleGluing
+All contents can also be found on the following Github: https://github.com/o-aix/DoubleGluing
 
 
 Installation:
